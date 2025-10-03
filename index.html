@@ -1,0 +1,133 @@
+<script type="text/javascript">
+ atOptions = {
+  'key' : 'c9d884c7216d189dd41993f4f5a514d2',
+  'format' : 'iframe',
+  'height' : 60,
+  'width' : 468,
+  'params' : {}
+ };
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/c9d884c7216d189dd41993f4f5a514d2/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Diwali</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mobile Responsive -->
+  <style>
+    body {
+      text-align: center;
+      font-family: "Noto Sans Devanagari", Arial, sans-serif;
+      background: #2c0f0f;
+      color: #fff;
+      margin: 0;
+      padding: 15px;
+    }
+    img {
+      width: 90%;
+      max-width: 320px;
+      border: 4px solid gold;
+      border-radius: 12px;
+      box-shadow: 0 0 15px yellow;
+    }
+    h1 {
+      font-size: 1.6em;
+      color: #ffeb3b;
+      margin-top: 15px;
+      text-shadow: 0 0 12px orange;
+    }
+    p {
+      font-size: 1.1em;
+      margin: 8px 0;
+    }
+    .greeting {
+      font-size: 1.2em;
+      font-weight: bold;
+      animation: glow 1.5s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #ff5722; }
+      to { text-shadow: 0 0 15px #ff9800; }
+    }
+    .input-box {
+      margin: 15px 0;
+    }
+    input {
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      width: 80%;
+      max-width: 250px;
+      font-size: 1em;
+      text-align: center;
+      margin-top: 8px;
+    }
+    button {
+      margin-top: 12px;
+      padding: 12px 18px;
+      font-size: 1em;
+      border: none;
+      border-radius: 6px;
+      background: #25d366;
+      color: white;
+      cursor: pointer;
+      width: 80%;
+      max-width: 280px;
+    }
+    button:hover {
+      background: #128c7e;
+    }
+  </style>
+</head>
+<body>
+  <!-- Laxmi GIF -->
+  <img src="lasmi.gif" alt="Diwali">
+
+  <!-- Greeting Text -->
+  <h1>✨ दीपों का त्यौहार ✨</h1>
+  <p>आपको और आपके परिवार को दिवाली की शुभकामनाएँ!</p>
+
+  <!-- Dynamic Greeting -->
+  <p id="personalGreeting" class="greeting"></p>
+
+  <!-- Input Box -->
+  <div class="input-box">
+    <label>आपका शुभ नाम:</label><br>
+    <input type="text" id="nameInput" placeholder="यहाँ अपना नाम लिखें">
+    <br>
+    <button onclick="generateLink()">📲 WhatsApp पर शेयर करें</button>
+  </div>
+
+  <script>
+    // URL parameter से नाम दिखाना
+    const params = new URLSearchParams(window.location.search);
+    const sender = params.get("name");
+    if (sender) {
+      document.getElementById("personalGreeting").innerText = 
+        💐 ${sender} की ओर से आपको और आपके परिवार को दीपावली की ढेर सारी शुभकामनाएँ! 💐;
+    }
+
+    function generateLink() {
+      const name = document.getElementById("nameInput").value.trim();
+      if (!name) {
+        alert("कृपया अपना नाम लिखें");
+        return;
+      }
+      const url = window.location.origin + window.location.pathname + "?name=" + encodeURIComponent(name);
+      const message = ${name} की ओर से आपको और आपके परिवार को दीपावली की ढेर सारी शुभकामनाएँ!\n\n${url};
+      const whatsappURL = "https://wa.me/?text=" + encodeURIComponent(message);
+      window.open(whatsappURL, "_blank");
+    }
+  </script>
+</body>
+</html>
+<script type="text/javascript">
+ atOptions = {
+  'key' : 'c9d884c7216d189dd41993f4f5a514d2',
+  'format' : 'iframe',
+  'height' : 60,
+  'width' : 468,
+  'params' : {}
+ };
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/c9d884c7216d189dd41993f4f5a514d2/invoke.js"></script>
